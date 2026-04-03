@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IZA Lounge <!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICE Lounge Abidjan - VIP Night Experience</title>
+
+<style>
+body {margin:0;font-family:Arial;background:#0a0a0a;color:white;}
+header {background:black;padding:15px;text-align:center;}
+header h1 {color:#00e5ff;}
+nav a {color:white;margin:0 10px;text-decoration:none;}
+
+.hero {
+height:100vh;
+background:url('https://images.unsplash.com/photo-1574391884720-bbc3740c59d1') center/cover;
+display:flex;align-items:center;justify-content:center;text-align:center;
+}
+.hero h2 {font-size:3em;background:rgba(0,0,0,0.6);padding:20px;}
+
+.section {padding:50px 20px;text-align:center;}
+
+.cards {display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card {background:#1a1a1a;padding:20px;border-radius:10px;width:260px;}
+
+button {
+background:#00e5ff;border:none;padding:15px 25px;
+font-weight:bold;border-radius:5px;cursor:pointer;
+}
+
+input, select {
+padding:10px;margin:10px;width:250px;border-radius:5px;border:none;
+}
+
+.gallery img {
+width:250px;height:200px;object-fit:cover;margin:10px;border-radius:10px;
+}
+
+footer {background:black;padding:20px;text-align:center;}
+
+.whatsapp {
+position:fixed;bottom:20px;right:20px;
+background:#25D366;padding:15px;border-radius:50%;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>ICE Lounge</h1>
+<nav>
+<a href="#vip">VIP</a>
+<a href="#events">Events</a>
+<a href="#reservation">Réservation</a>
+<a href="#paiement">Paiement</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Expérience Nightlife Premium à Abidjan 🔥</h2>
+</section>
+
+<section id="vip" class="section">
+<h2>Tables VIP</h2>
+<div class="cards">
+<div class="card">
+<h3>Silver</h3>
+<p>1 bouteille + table</p>
+<p>50 000 FCFA</p>
+</div>
+<div class="card">
+<h3>Gold</h3>
+<p>2 bouteilles + chicha</p>
+<p>120 000 FCFA</p>
+</div>
+<div class="card">
+<h3>Platinum</h3>
+<p>VIP + service dédié</p>
+<p>250 000 FCFA</p>
+</div>
+</div>
+</section>
+
+<section id="events" class="section">
+<h2>Événements</h2>
+<p>🎧 DJ Nights | 🎉 Anniversaires | 🔥 After Party</p>
+</section>
+
+<section class="section gallery">
+<h2>Ambiance</h2>
+<img src="https://images.unsplash.com/photo-1566737236500-c8ac43014a8e">
+<img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+<img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819">
+</section>
+
+<section id="reservation" class="section">
+<h2>Réserver une table</h2>
+
+<form onsubmit="sendWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Nom" required><br>
+<input type="number" id="people" placeholder="Nombre de personnes" required><br>
+<select id="pack">
+<option>Silver</option>
+<option>Gold</option>
+<option>Platinum</option>
+</select><br>
+
+<button type="submit">Réserver via WhatsApp</button>
+</form>
+
+</section>
+
+<section id="paiement" class="section">
+<h2>Paiement Mobile</h2>
+<p>Payez facilement via :</p>
+
+<div class="cards">
+<div class="card">Wave</div>
+<div class="card">Orange Money</div>
+<div class="card">MTN Money</div>
+</div>
+
+<p>📞 Envoyez la preuve sur WhatsApp après paiement</p>
+</section>
+
+<footer>
+<p>📍 Riviera Palmeraie, Abidjan</p>
+<p>📞 +225 07 48 65 75 67</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2250748657567">💬</a>
+
+<script>
+function sendWhatsApp(){
+let name = document.getElementById("name").value;
+let people = document.getElementById("people").value;
+let pack = document.getElementById("pack").value;
+
+let message = `Réservation ICE Lounge:%0A Nom: ${name}%0A Personnes: ${people}%0A Pack: ${pack}`;
+
+window.open(`https://wa.me/2250748657567?text=${message}`);
+}
+</script>
+
+</body>
+</html> Abidjan - Restaurant & Lounge Premium</title>
+
+<style>
+body {margin:0;font-family:Arial;background:#0b0b0b;color:white;}
+
+header {background:black;padding:15px;text-align:center;}
+header h1 {color:#d4af37;} /* couleur luxe gold */
+
+nav a {color:white;margin:0 10px;text-decoration:none;}
+
+.hero {
+height:90vh;
+background:url('https://images.unsplash.com/photo-1552566626-52f8b828add9') center/cover;
+display:flex;align-items:center;justify-content:center;text-align:center;
+}
+.hero h2 {font-size:2.8em;background:rgba(0,0,0,0.6);padding:20px;}
+
+.section {padding:50px 20px;text-align:center;}
+
+.cards {display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card {
+background:#1c1c1c;padding:20px;border-radius:10px;width:260px;
+border:1px solid #d4af37;
+}
+
+button {
+background:#d4af37;border:none;padding:15px 25px;
+font-weight:bold;border-radius:5px;cursor:pointer;
+}
+
+input, select {
+padding:10px;margin:10px;width:250px;border-radius:5px;border:none;
+}
+
+footer {background:black;padding:20px;text-align:center;}
+
+.whatsapp {
+position:fixed;bottom:20px;right:20px;
+background:#25D366;padding:15px;border-radius:50%;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>IZA Lounge</h1>
+<nav>
+<a href="#menu">Menu</a>
+<a href="#vip">VIP</a>
+<a href="#reservation">Réservation</a>
+<a href="#events">Events</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Restaurant & Lounge Premium à Abidjan ✨</h2>
+</section>
+
+<section id="menu" class="section">
+<h2>Notre Univers</h2>
+<div class="cards">
+<div class="card">
+<h3>🍽️ Restaurant</h3>
+<p>Plats africains & internationaux</p>
+</div>
+<div class="card">
+<h3>🍸 Lounge</h3>
+<p>Ambiance chill & festive</p>
+</div>
+<div class="card">
+<h3>💼 Business Spot</h3>
+<p>Idéal pour rendez-vous & networking</p>
+</div>
+</div>
+</section>
+
+<section id="vip" class="section">
+<h2>Offres Premium</h2>
+<div class="cards">
+<div class="card">
+<h3>Table Standard</h3>
+<p>Repas + boissons</p>
+<p>30 000 FCFA</p>
+</div>
+
+<div class="card">
+<h3>Pack Lounge</h3>
+<p>Bouteille + chicha</p>
+<p>100 000 FCFA</p>
+</div>
+
+<div class="card">
+<h3>VIP Business</h3>
+<p>Espace privé + service premium</p>
+<p>200 000 FCFA</p>
+</div>
+</div>
+</section>
+
+<section id="reservation" class="section">
+<h2>Réserver</h2>
+
+<form onsubmit="sendWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Nom" required><br>
+<input type="number" id="people" placeholder="Nombre de personnes" required><br>
+
+<select id="type">
+<option>Restaurant</option>
+<option>Lounge</option>
+<option>VIP</option>
+</select><br>
+
+<button type="submit">Réserver via WhatsApp</button>
+</form>
+
+</section>
+
+<section id="events" class="section">
+<h2>Événements</h2>
+<p>🎧 Afterwork | 🎉 Anniversaires | 🍾 Soirées VIP</p>
+</section>
+
+<section class="section">
+<h2>Paiement Mobile</h2>
+<div class="cards">
+<div class="card">Wave</div>
+<div class="card">Orange Money</div>
+<div class="card">MTN Money</div>
+</div>
+<p>Envoyez la preuve via WhatsApp</p>
+</section>
+
+<footer>
+<p>📍 Riviera Palmeraie, Abidjan</p>
+<p>📞 +225 01 71 36 23 40</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2250171362340">💬</a>
+
+<script>
+function sendWhatsApp(){
+let name = document.getElementById("name").value;
+let people = document.getElementById("people").value;
+let type = document.getElementById("type").value;
+
+let message = `Réservation IZA Lounge:%0A Nom: ${name}%0A Personnes: ${people}%0A Type: ${type}`;
+
+window.open(`https://wa.me/2250171362340?text=${message}`);
+}
+</script>
+
+</body>
+</html>
